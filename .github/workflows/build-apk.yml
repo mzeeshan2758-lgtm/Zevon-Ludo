@@ -1,4 +1,4 @@
-name: Build Block Adventure APK
+name: Build Zevon Ludo APK
 
 on:
   workflow_dispatch:
@@ -14,7 +14,7 @@ jobs:
 
       - name: Project unzip
         run: |
-          unzip -o zevon-ludo-v5.zip
+          unzip -o zevon-ludo-v6.zip
           ls -la
 
       - name: Node setup
